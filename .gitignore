@@ -1,0 +1,24 @@
+# Compiled Binaries & Object Files
+Debug/
+Release/
+build/
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# Doxygen Generated Output
+html/
+latex/
+
+# Eclipse CDT & IDE Metadata
+.cproject
+.project
+.gdbinit
+.settings/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

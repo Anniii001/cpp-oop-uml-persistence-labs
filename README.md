@@ -204,5 +204,5 @@ doxygen APT_LAB2_Battleship_Aniket.doxyfile
 ```
 
 ```bash
-git clone [https://github.com/](https://github.com/)Anniii001/cpp-oop-uml-persistence-labs.git
+git clone [https://github.com/](https://github.com/)AniketSherigar/cpp-oop-uml-persistence-labs.git
 ```
